@@ -15,3 +15,4 @@ Updated CRUD Operations in C++
 Example of Error Handling (For Empty Filter Runtime Error)
 
 <img width="787" height="52" alt="bd7ab74f-9c5f-4946-96e6-27012313d00a" src="https://github.com/user-attachments/assets/58ef4c0b-046c-4fbd-8b49-886a58023017" />
+
